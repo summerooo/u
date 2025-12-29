@@ -2,7 +2,7 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import path from 'path'
 
-let baseUrl = 'http://10.7.89.180:1116 '
+let baseUrl = 'http://192.168.1.173:1116'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [vue()],
