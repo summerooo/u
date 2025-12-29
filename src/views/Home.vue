@@ -243,6 +243,8 @@ const particlesOptions = ref({
   background: #fbfbfd;
   color: #2c3e50;
   font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  overflow-x: hidden;
+  width: 100%;
 }
 
 #tsparticles {
@@ -318,7 +320,7 @@ const particlesOptions = ref({
     align-items: center;
     gap: 60px;
     padding: 0 40px;
-      flex: 1;
+    width: 100%;
     
     .hero-text-content {
       flex: 1;
@@ -334,9 +336,9 @@ const particlesOptions = ref({
           display: block;
         }
         
-        .mint { color: #55efc4; text-shadow: 2px 2px 0px rgba(0,0,0,0.05); }
-        .peach { color: #fab1a0; text-shadow: 2px 2px 0px rgba(0,0,0,0.05); }
-        .blue { color: #81ecec; text-shadow: 2px 2px 0px rgba(0,0,0,0.05); }
+        .mint { color: #55efc4; text-shadow: 2px 2px 0px rgba(0,0,0,0.05); overflow-wrap: break-word; }
+        .peach { color: #fab1a0; text-shadow: 2px 2px 0px rgba(0,0,0,0.05); overflow-wrap: break-word; }
+        .blue { color: #81ecec; text-shadow: 2px 2px 0px rgba(0,0,0,0.05); overflow-wrap: break-word; }
       }
       
       .hero-sub {
@@ -345,6 +347,7 @@ const particlesOptions = ref({
         margin-top: 24px;
         font-weight: 500;
         max-width: 500px;
+        width: 100%;
       }
       
       .hero-actions {
@@ -362,6 +365,7 @@ const particlesOptions = ref({
       max-width: 500px;
       
       .scenario-card {
+        padding: 10px;
         aspect-ratio: 1;
         border-radius: 24px;
         display: flex;
@@ -477,6 +481,7 @@ const particlesOptions = ref({
     border-top: 8px solid transparent;
     display: flex;
     flex-direction: column;
+    overflow: hidden;
     
     &:hover {
       transform: translateY(-10px);
@@ -539,6 +544,7 @@ const particlesOptions = ref({
         min-height: 2rem; 
         display: flex; 
         align-items: center;
+        overflow-wrap: break-word;
       }
       
       p { 
@@ -547,6 +553,7 @@ const particlesOptions = ref({
         line-height: 1.5; 
         font-size: 0.95rem; 
         min-height: 3rem;
+        overflow-wrap: break-word;
       }
       
       .feature-dots {
@@ -618,6 +625,7 @@ const particlesOptions = ref({
 
     .mini-swiper {
       width: 320px;
+      max-width: 90vw;
       height: 660px;
       
       .swiper-slide {
@@ -711,12 +719,12 @@ const particlesOptions = ref({
     }
   }
   
-  .hero-wrapper {
+    .hero-wrapper {
     flex-direction: column;
     text-align: center;
     gap: 40px !important;
     padding: 0 20px;
-      flex: 1;
+    width: 100%;
     
     .hero-text-content {
       .hero-title {
@@ -760,7 +768,7 @@ const particlesOptions = ref({
 @media (max-width: 600px) {
   .nav {
     .nav-wrapper {
-      padding: 0 15px;
+      padding: 0 10px;
     }
     
     .logo-group {
@@ -779,10 +787,10 @@ const particlesOptions = ref({
     }
   }
   
-  .hero-wrapper {
+    .hero-wrapper {
     padding: 0 15px;
     gap: 30px !important;
-      flex: 1;
+    width: 100%;
     
     .hero-text-content {
       .hero-title {
