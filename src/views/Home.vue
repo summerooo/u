@@ -11,14 +11,14 @@
           <div class="logo-icon"></div>
           <div class="logo-text">{{ t('header.title') }}</div>
         </div>
-        <div class="links">
+        <!-- <div class="links">
           <el-button link class="lang-toggle" @click="toggleLang">
             {{ t('header.lang') }}
           </el-button>
           <el-button round class="login-btn" @click="$router.push('/login')">
             {{ t('home.nav.login') }}
           </el-button>
-        </div>
+        </div> -->
       </div>
     </nav>
 
